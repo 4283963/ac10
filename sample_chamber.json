@@ -1,0 +1,93 @@
+{
+  "chamber_id": "PM-CRUSH-001",
+  "chamber_name": "1号粉碎腔",
+  "measurement_date": "2026-05-25T10:30:00",
+  "inspector": "张工",
+  "safety_threshold_mm": 0.2,
+  "walls": [
+    {
+      "name": "front",
+      "label": "前壁",
+      "azimuth": "前 (0°)",
+      "reference_distance_mm": 450.0,
+      "measured_distances_mm": [450.31, 450.48, 450.27, 450.52, 450.38],
+      "part_number": "CRUSH-LINER-F-450",
+      "material": "高锰钢 ZGMn13",
+      "dimensions_mm": {
+        "length": 800,
+        "width": 450,
+        "thickness": 20
+      }
+    },
+    {
+      "name": "back",
+      "label": "后壁",
+      "azimuth": "后 (180°)",
+      "reference_distance_mm": 450.0,
+      "measured_distances_mm": [450.12, 450.08, 450.15, 450.05, 450.10],
+      "part_number": "CRUSH-LINER-B-450",
+      "material": "高锰钢 ZGMn13",
+      "dimensions_mm": {
+        "length": 800,
+        "width": 450,
+        "thickness": 20
+      }
+    },
+    {
+      "name": "left",
+      "label": "左壁",
+      "azimuth": "左 (270°)",
+      "reference_distance_mm": 300.0,
+      "measured_distances_mm": [300.18, 300.22, 300.15, 300.19, 300.21],
+      "part_number": "CRUSH-LINER-L-300",
+      "material": "高锰钢 ZGMn13",
+      "dimensions_mm": {
+        "length": 800,
+        "width": 300,
+        "thickness": 20
+      }
+    },
+    {
+      "name": "right",
+      "label": "右壁",
+      "azimuth": "右 (90°)",
+      "reference_distance_mm": 300.0,
+      "measured_distances_mm": [300.05, 300.03, 300.07, 300.02, 300.06],
+      "part_number": "CRUSH-LINER-R-300",
+      "material": "高锰钢 ZGMn13",
+      "dimensions_mm": {
+        "length": 800,
+        "width": 300,
+        "thickness": 20
+      }
+    },
+    {
+      "name": "top",
+      "label": "顶壁",
+      "azimuth": "顶 (上)",
+      "reference_distance_mm": 200.0,
+      "measured_distances_mm": [200.01, 200.02, 200.00, 200.03, 200.01],
+      "part_number": "CRUSH-LINER-T-200",
+      "material": "高锰钢 ZGMn13",
+      "dimensions_mm": {
+        "length": 800,
+        "width": 200,
+        "thickness": 20
+      }
+    },
+    {
+      "name": "bottom",
+      "label": "底壁",
+      "azimuth": "底 (下)",
+      "reference_distance_mm": 200.0,
+      "measured_distances_mm": [200.55, 200.61, 200.48, 200.58, 200.52],
+      "part_number": "CRUSH-LINER-D-200",
+      "material": "高锰钢 ZGMn13",
+      "dimensions_mm": {
+        "length": 800,
+        "width": 200,
+        "thickness": 20
+      }
+    }
+  ]
+}
